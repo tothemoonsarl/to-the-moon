@@ -40,7 +40,7 @@ input[type=email]{font:inherit;font-weight:400;color:var(--ink);background:var(-
 .piliers b{display:block;font:700 21px/1.2 var(--f-display);margin-bottom:8px}.piliers span{color:var(--muted)}
 .cartes{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(28px,5vw,64px);margin-top:28px}
 .cartes div{border-top:1.5px solid var(--ink);padding:18px 0 30px}.cartes h3{font-size:20px;margin-bottom:8px}.cartes p{color:var(--muted)}
-.gerant{margin-top:clamp(28px,4vw,48px);max-width:68ch}.gerant p{margin-top:14px;color:var(--muted)}
+.gerant{margin-top:clamp(28px,4vw,48px)}.gerant p{margin-top:16px;color:var(--muted);font-size:clamp(16px,1.4vw,18px);line-height:1.65}
 .tuiles{display:flex;flex-wrap:wrap;gap:24px clamp(36px,7vw,96px);margin-top:32px}.tuiles div{max-width:270px}
 .tuiles b{display:block;font:700 clamp(40px,5.4vw,60px)/1 var(--f-display);font-variant-numeric:tabular-nums}.tuiles span{display:block;margin-top:8px;color:var(--muted);font-size:15px}
 .etapes section{display:grid;grid-template-columns:200px 1fr;gap:4px 40px;border-top:1.5px solid var(--ink);padding-block:22px 26px}.etapes section:first-child{margin-top:32px}
