@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Area privata — To The Moon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/mandat/espace.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="/it/"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="var(--ink)"/><circle cx="21" cy="12" r="11" fill="var(--bg)"/></svg><span>To The Moon <small>Sàrl</small></span></a>
+  <nav class="lang" aria-label="Lingua"><a href="/mandat/" lang="fr" hreflang="fr" aria-label="Français" title="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#002395"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ED2939"/></svg></a><a href="/en/mandat/" lang="en" hreflang="en" aria-label="English" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uk-s"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="uk-t"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk-s)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#uk-t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></a><a href="/de/mandat/" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch"><svg viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></svg></a><a href="/it/mandat/" lang="it" hreflang="it" aria-label="Italiano" title="Italiano" aria-current="page"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg></a></nav>
+  <button class="btn ghost" type="button" id="sortir" hidden>Uscire</button>
+</div></header>
+<main>
+  <section id="porte" hidden><div class="wrap porte">
+    <div><svg class="piece" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#F7931A"/><path fill="#fff" d="M23.189 14.02c.314-2.096-1.283-3.223-3.465-3.975l.708-2.84-1.728-.43-.69 2.765c-.454-.114-.92-.22-1.385-.326l.695-2.783L15.596 6l-.708 2.839c-.376-.086-.746-.17-1.104-.26l.002-.009-2.384-.595-.46 1.846s1.283.294 1.256.312c.7.175.826.638.805 1.006l-.806 3.235c.048.012.11.03.18.057l-.183-.045-1.13 4.532c-.086.212-.303.531-.793.41.018.025-1.256-.313-1.256-.313l-.858 1.978 2.25.561c.418.105.828.215 1.231.318l-.715 2.872 1.727.43.708-2.84c.472.127.93.245 1.378.357l-.706 2.828 1.728.43.715-2.866c2.948.558 5.164.333 6.097-2.333.752-2.146-.037-3.385-1.588-4.192 1.13-.26 1.98-1.003 2.207-2.538zm-3.95 5.538c-.533 2.147-4.148.986-5.32.695l.95-3.805c1.172.293 4.929.872 4.37 3.11zm.535-5.569c-.487 1.953-3.495.96-4.47.717l.86-3.45c.975.243 4.118.696 3.61 2.733z"/></svg><h1>Area privata, su invito.</h1><p class="intro">Riservata alle persone con cui siamo già in contatto. Inserite l'indirizzo e-mail che ci avete fornito: riceverete un link di accesso personale.</p></div>
+    <form class="carte" id="entree">
+      <label class="champ" for="email">Il vostro indirizzo e-mail<input type="email" id="email" name="email" required autocomplete="email" maxlength="200"></label>
+      <label class="case"><input type="checkbox" id="suisse" required><span>Sono domiciliato in Svizzera e consulto quest'area a titolo personale.</span></label>
+      <button class="btn" id="envoyer">Ricevere il link</button>
+      <p class="etat" id="etat" role="status"></p>
+      <p class="petit">Non avete ancora accesso? <a href="/it/#contact">Scriveteci</a></p>
+    </form>
+  </div></section>
+  <div id="dossier" hidden>
+    <section class="hero"><div class="wrap"><p class="kick" id="kick"></p><h1 id="h1"></h1><div class="piliers" id="piliers"></div></div></section>
+    <section class="bloc"><div class="wrap"><h2 id="ts"></h2><p class="sous" id="tsSous"></p><div class="cond" id="cond"></div></div></section>
+    <section class="bloc"><div class="wrap" id="programme"></div></section>
+    <section class="bloc"><div class="wrap"><h2 id="risque"></h2><ul class="risques" id="risques"></ul><a class="btn" href="/it/#contact">Contattateci</a><p class="petit" id="mention" style="margin-top:32px;max-width:90ch"></p></div></section>
+  </div>
+</main>
+<footer><div class="wrap">© 2026 To The Moon Sàrl · Svizzera</div></footer>
+<script type="application/json" id="mots">{"envoi": "Invio…", "envoye": "Se questo indirizzo è autorizzato, un link è appena partito. È valido 20 minuti; controllate anche la posta indesiderata.", "saisie": "Verificate l'indirizzo e spuntate la casella.", "expire": "Questo link non è più valido. Richiedetene uno nuovo.", "trop": "Troppe richieste. Riprovate tra un minuto.", "panne": "L'area è momentaneamente non disponibile. Riprovate tra un istante."}</script>
+<script src="/mandat/espace.js"></script>
+</body>
+</html>
